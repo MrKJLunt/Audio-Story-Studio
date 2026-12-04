@@ -1,91 +1,101 @@
 # Audio Story Studio
 
-Audio Story Studio is an AI-assisted content production workflow designed to transform original written stories into fully narrated and visually illustrated audio productions.
+Audio Story Studio is a collection of AI-assisted tools and workflows designed to support the transformation of written stories into narrated audio productions with synchronised subtitles.
 
-The project combines story development, narration generation, subtitle creation, AI image generation, character consistency management, quality assurance and final video production into a repeatable workflow.
-
-The workflow is used to support the production of content for the Beyond Earth Stories YouTube channel.
+The project was created to reduce repetitive production tasks, improve subtitle accuracy and consistency, and provide a structured workflow for producing narration and subtitles from completed story scripts.
 
 ## Project Overview
 
-The objective of Audio Story Studio is to streamline the production of long-form science-fiction stories while maintaining a high level of narrative, visual and technical quality.
+Audio Story Studio supports the narration and subtitle production stage of the content creation process.
 
-Each production may contain 25 or more AI-generated images, carefully matched to the story narration and subtitle timings. Visual assets are planned to support story pacing, scene transitions and audience engagement.
+Starting with a completed story script, the workflow assists with narration generation, subtitle creation, subtitle synchronisation, subtitle review and correction, and the preparation of audio and subtitle outputs for use in wider production workflows.
 
-The workflow has evolved through continuous improvement and incorporates automation wherever practical to reduce manual effort while maintaining creative control.
+The project has evolved through continuous testing, refinement and practical use, with a focus on improving efficiency while maintaining quality and creative control.
 
-## Production Workflow
+## Objectives
 
-1. Story creation and editing
-2. Narration generation using AI text-to-speech tools
-3. Subtitle generation
-4. Subtitle review and correction
-5. Scene planning based on narration and subtitle timings
-6. AI image generation for key story scenes
-7. Character consistency management across episodes and story arcs
-8. Image duration planning to match narration timing
-9. Video assembly in DaVinci Resolve
-10. Quality assurance and final review
-11. Publication to YouTube
+- Convert written stories into narrated audio
+- Create subtitle files and synchronise them with narration
+- Support subtitle review and correction
+- Improve subtitle accuracy and consistency
+- Reduce repetitive manual production tasks
+- Establish a repeatable production workflow
+- Produce audio and subtitle outputs for downstream content creation
+
+## Core Workflow
+
+1. Story preparation
+2. AI text-to-speech generation
+3. Audio review
+4. Subtitle creation
+5. Subtitle synchronisation
+6. Subtitle review and correction
+7. Final audio export
+8. Preparation of audio and subtitle outputs
 
 ## Key Features
 
-- AI-assisted narration production
-- Automated subtitle generation
-- Subtitle correction and synchronisation workflows
-- AI-generated visual storytelling
-- Scene-by-scene image planning
-- Image duration calculation based on subtitle timings
-- Character consistency management across episodes
-- Quality assurance processes
-- Video production in DaVinci Resolve
-- Repeatable workflow design and documentation
+- AI-assisted narration generation
+- Automated subtitle creation
+- Subtitle review and correction workflows
+- Subtitle synchronisation support
+- Structured production processes
+- Workflow documentation
+- Process automation where appropriate
+- Support for quality assurance and review activities
 
-## Challenges Solved
-
-### Character Consistency
-
-Maintaining consistent character appearances across multiple episodes and story arcs is a key requirement. Reference-based workflows are used to ensure recurring characters remain visually recognisable throughout a series.
+## Challenges Addressed
 
 ### Subtitle Accuracy
 
-Custom tools and processes are used to review and correct subtitles to improve synchronisation between narration and on-screen text.
-
-### Visual Story Planning
-
-Rather than generating random imagery, scenes are planned to align with story events, dialogue and pacing. Image durations are determined from subtitle timing data to support a smoother viewing experience.
+Generated subtitles frequently require review and correction. Audio Story Studio supports this process by providing tools and workflows designed to improve subtitle accuracy and alignment with narration.
 
 ### Production Efficiency
 
-The workflow combines multiple AI and automation tools to reduce repetitive manual tasks while maintaining high production standards.
+Narration and subtitle production can involve repetitive manual tasks. The project aims to streamline these activities through structured workflows and selective automation.
 
-## Technologies and Tools
+### Workflow Consistency
+
+The workflow provides a consistent framework for producing narration and subtitles using the same review procedures and production standards across multiple stories.
+
+## Technologies
 
 - Python
 - AI Text-to-Speech Systems
 - Subtitle Processing Tools
-- Generative AI Image Creation
 - Workflow Automation
-- DaVinci Resolve
-- Quality Assurance Processes
+- Generative AI
 
 ## Skills Demonstrated
 
 - Workflow Design
-- Process Automation
-- Data Processing
-- Quality Assurance
-- Project Documentation
-- Visual Asset Management
+- Process Improvement
+- Automation
+- Quality Assurance Support
+- Subtitle Processing
+- Technical Documentation
 - AI-Assisted Development
 - Problem Solving
 - Continuous Improvement
 
-## Related Project
+## Related Projects
 
-### Beyond Earth Stories
+Audio Story Studio focuses on narration and subtitle production.
+
+The outputs can be used within wider content-production workflows, including the Beyond Earth Stories project, where audio, subtitles, imagery and video editing are combined to create complete story productions.
+
+## Beyond Earth Stories
 
 Beyond Earth Stories is a science-fiction storytelling project exploring speculative futures, emerging technologies, artificial intelligence and humanity's place in the wider universe.
+
+The wider production workflow incorporates:
+
+- Narration and subtitle outputs from Audio Story Studio
+- AI-generated imagery
+- Character continuity management across story episodes
+- Visual scene planning
+- Video production in DaVinci Resolve
+- Publication to YouTube
 
 YouTube Channel:
 
@@ -93,10 +103,14 @@ https://www.youtube.com/@BeyondEarthStoriesHQ
 
 ## Future Development
 
-Planned improvements include:
+Planned areas of development include:
 
 - Additional workflow automation
-- Enhanced subtitle analysis tools
-- Improved character consistency techniques
-- Expanded production metrics and reporting
-- Further integration of AI-assisted production tools
+- Enhanced subtitle correction capabilities
+- Improved workflow configuration options
+- Expanded production support tools
+- Continued refinement of production processes
+
+## Disclaimer
+
+Audio Story Studio is an independent personal project developed to support creative storytelling workflows. The project focuses on narration and subtitle production and does not include image generation, video editing or publication functionality, which are handled within separate production workflows.
